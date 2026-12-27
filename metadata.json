@@ -1,0 +1,6 @@
+{
+  "name": "Cluley",
+  "description": "Sugar-free mint tins in five bold flavours with kinetic burst transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
